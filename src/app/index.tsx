@@ -1,5 +1,5 @@
-import { Text, View, StyleSheet, Pressable } from "react-native";
 import { Link } from 'expo-router';
+import { Pressable, StyleSheet, Text, View } from "react-native";
 
 export default function Index() {
   return (
@@ -12,7 +12,17 @@ export default function Index() {
       </Link>
       <Link href="/students">
         <Pressable>
-          <Text>Profile</Text>
+          <Text>Student</Text>
+        </Pressable>
+      </Link>
+      <Link href="/tasks">
+        <Pressable>
+          <Text>Tasks</Text>
+        </Pressable>
+      </Link>
+      <Link href="/idcard">
+        <Pressable>
+          <Text>บัตรนักเรียน</Text>
         </Pressable>
       </Link>
     </View>

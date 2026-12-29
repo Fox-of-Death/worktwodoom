@@ -1,6 +1,10 @@
 export type Student = {
-    id: number;
-    name: string;
-    age: number;
-    major: string;
-}
+  id: number;
+  name: string;
+  age: number;
+  major: string;
+};
+
+export type AttendanceStudent = Student & {
+  present: boolean;
+};
