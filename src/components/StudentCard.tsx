@@ -13,6 +13,8 @@ export default function StudentCard(props: StudentCardProps) {
       </View>
       <View style={styles.info}>
         <Text style={styles.name}>{props.student.name}</Text>
+        <Text style={styles.detail}>อายุ {props.student.age} ปี</Text>
+        <Text style={styles.detail}>{props.student.major}</Text>
       </View>
     </View>
   );
